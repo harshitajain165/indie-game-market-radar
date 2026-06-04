@@ -1,0 +1,59 @@
+{
+  "title": "Input schema of the indie-game-market-radar",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Start URLs",
+      "type": "array",
+      "description": "URLs to start crawling from. Can include game listing pages (e.g., https://itch.io/games/tag-indie) or individual game pages. Supports itch.io, Steam, GOG, GameJolt, and Epic Games Store.",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://itch.io/games/tag-indie"
+        }
+      ]
+    },
+    "maxRequestsPerCrawl": {
+      "title": "Max Requests per Crawl",
+      "type": "integer",
+      "description": "Maximum number of pages to crawl. Lower values are faster but may miss some games.",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "extractOnlyGamePages": {
+      "title": "Extract Only Game Pages",
+      "type": "boolean",
+      "description": "If enabled, only extracts data from game detail pages, skipping listing pages. Useful when you already have a list of game URLs.",
+      "default": false
+    },
+    "minPrice": {
+      "title": "Minimum Price (USD)",
+      "type": "number",
+      "description": "Filter games by minimum price in USD. Leave empty to include all prices.",
+      "minimum": 0
+    },
+    "maxPrice": {
+      "title": "Maximum Price (USD)",
+      "type": "number",
+      "description": "Filter games by maximum price in USD. Leave empty to include all prices.",
+      "minimum": 0
+    },
+    "platforms": {
+      "title": "Platforms",
+      "type": "array",
+      "description": "Filter games by platform. Options: 'all', 'itch.io', 'steam', 'gog', 'gamejolt', 'epic'. Select 'all' to include all platforms.",
+      "default": ["all"],
+      "editor": "stringList"
+    },
+    "tags": {
+      "title": "Tags Filter",
+      "type": "array",
+      "description": "Filter games by tags (case-insensitive partial match). Leave empty to include all tags.",
+      "default": [],
+      "editor": "stringList"
+    }
+  }
+}
+

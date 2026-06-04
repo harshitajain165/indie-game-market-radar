@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "indie-game-market-radar",
+  "title": "Indie Game Market Radar",
+  "description": "Multi-platform web scraper that extracts comprehensive metadata from indie game marketplaces including itch.io, Steam, GOG, GameJolt, and Epic Games Store. Perfect for market research, trend analysis, price tracking, and building indie game discovery tools.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "indie-game-scraper",
+    "source": "https://github.com/apify/actor-templates"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
+

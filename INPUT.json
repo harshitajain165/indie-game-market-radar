@@ -1,0 +1,14 @@
+{
+  "startUrls": [
+    {
+      "url": "https://store.steampowered.com/app/367520"
+    }
+  ],
+  "maxRequestsPerCrawl": 1,
+  "extractOnlyGamePages": true,
+  "minPrice": null,
+  "maxPrice": null,
+  "platforms": ["all"],
+  "tags": []
+}
+
